@@ -12,18 +12,18 @@
     "verify": "node scripts/verify-dist.mjs"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "7.3.2",
+    "@astrojs/markdown-remark": "7.3.10",
     "@astrojs/rss": "4.0.19",
-    "astro": "7.3.8",
-    "katex": "0.16.47",
+    "astro": "7.4.13",
+    "katex": "0.19.1",
     "rehype-katex": "7.0.1",
-    "remark-cjk-friendly": "2.3.2",
-    "remark-github-blockquote-alert": "2.1.0",
+    "remark-cjk-friendly": "2.3.4",
+    "remark-github-blockquote-alert": "2.1.1",
     "remark-math": "6.0.0"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
-    "turndown": "^7.2.4",
+    "@astrojs/check": "0.9.12",
+    "turndown": "^7.2.5",
     "typescript": "6.0.3"
   }
 }
